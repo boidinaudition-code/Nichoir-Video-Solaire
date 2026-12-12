@@ -15,7 +15,7 @@ Les tableaux chiffrés sont générés depuis [bom.csv](bom.csv) par `python too
 
 ## Le panneau : le P110 reste le meilleur choix vérifié
 
-Le toit mesure 300 mm dans la pente sur 250 mm. Le [Voltaic P110](https://voltaicsystems.com/10-watt-panel-etfe) (223 × 274 mm, 9,54 W crête, Vmp 5,71 V) y tient avec 13 mm de marge. Aucun panneau 6 V plus puissant et compatible avec le toit n'a été trouvé :
+Le toit de référence lors du choix du panneau mesurait 300 mm dans la pente sur 250 mm. La [variante de fabrication 25 mm](plans/fabrication-25mm.md) porte sa longueur à 320 mm ; le P110 reste retenu. Le [Voltaic P110](https://voltaicsystems.com/10-watt-panel-etfe) (223 × 274 mm, 9,54 W crête, Vmp 5,71 V) y tient avec 13 mm de marge. Aucun panneau 6 V plus puissant et compatible avec le toit n'a été trouvé :
 
 | Panneau examiné | Dimensions | Pourquoi non |
 |---|---|---|
@@ -152,7 +152,7 @@ L'intérieur d'un nichoir est sombre, même de jour : la lumière n'entre que pa
 
 ## Montage
 
-- **Presse-étoupe PG7** : perçage 12,5 mm. Dans la paroi de 20 mm du nichoir, lamer l'intérieur (environ Ø 25) pour que l'écrou prenne : mesurer d'abord la longueur filetée du presse-étoupe reçu.
+- **Presse-étoupe PG7** : perçage 12,5 mm. Dans la paroi de 25 mm du nichoir (variante retenue), lamer l'intérieur (environ Ø 25) pour que l'écrou prenne : mesurer d'abord la longueur filetée du presse-étoupe reçu.
 - **Cordon USB coupé** : seule la moitié USB-C sert. Repérer au multimètre les fils du +5 V et de la masse ; isoler D+ et D−.
 - **PIR** : sous la cloison, lentille dans une fenêtre tournée vers la chambre ; le câble reste dans le compartiment.
 - **Coffret** : ombragé, entrées de câbles par le dessous, accus calés.
@@ -160,7 +160,7 @@ L'intérieur d'un nichoir est sombre, même de jour : la lumière n'entre que pa
 
 ## Hors électronique (non chiffré, magasin de bricolage)
 
-D'après les [plans](plans/README.md) : planche de 20 mm d'au moins 180 × 2 050 mm ; toit 300 × 250 ; contreplaqué marine de 10 mm (100 × 80) pour la plaque de trappe ; barre de fixation 40 × 600 × 20 ; vis inox 4 × 40, dont deux pivots avec rondelles ; crochet ou vis de blocage de la porte ; couverture EPDM ou tôle ; joint mousse ; silicone neutre ; platine et cales de 10 mm pour le panneau ; fil ou sangle de fixation au support ; huile de lin facultative.
+D'après le [plan de fabrication 25 mm](plans/fabrication-25mm.md), retenu le 12/12/2026 : deux planches de bois massif brut non traité de 2 500 × 195 × 25 mm ; toit fini 320 × 250 issu de deux demi-toits ; chute de bois ou contreplaqué extérieur de 10 mm (100 × 80) pour la plaque de trappe ; barre 40 × 600 × 25 issue des planches ; vis inox A2 4 × 50 pour la caisse et les pivots, rondelles fines, vis courtes adaptées à la trappe et au panneau ; crochet ou vis de blocage de la porte ; membrane EPDM continue ou tôle ; colle à bois extérieure D4 ; colle compatible EPDM ; joint mousse ; silicone neutre ; platine et cales de 10 mm pour le panneau ; grillage inox fin ; fil ou sangle de fixation ; huile de lin facultative. Découpes magasin droites, largeur complète, minimum 100 mm : planche 1 : 850, 510, 340, 150, 150, 100 mm ; planche 2 : 330, 330, 650 mm. Conserver les chutes. Prix et essence du bois non confirmés.
 
 Visserie du panneau : le kit Voltaic « ETFE Panel Screw & Washer Set » est en rupture chez Kiwi ; choisir des vis inox selon les trous du panneau.
 
