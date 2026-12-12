@@ -1,8 +1,8 @@
 # Plan de fabrication — bois 25 mm (12/12/2026)
 
-[Accueil](../../README.md) · [Plan initial 20 mm](README.md) · [BOM](../bom.md)
+[Accueil](../../README.md) · [Plans cotés 25 mm](README.md) · [BOM](../bom.md)
 
-**Version retenue pour la fabrication.** Deux planches de bois massif brut non traité de 2 500 × 195 × 25 mm. Essence à confirmer (Douglas indisponible au magasin). Le plan initial à 20 mm et ses SVG générés restent une référence historique : ne pas mélanger les cotes. Adaptation dimensionnelle sur papier, montage à blanc indispensable.
+**Version retenue pour la fabrication.** Deux planches de bois massif brut non traité de 2 500 × 195 × 25 mm. Essence à confirmer (Douglas indisponible au magasin). Tous les dessins cotés et le générateur sont désormais en 25 mm. Adaptation dimensionnelle sur papier, montage à blanc indispensable.
 
 ## Débit à demander en magasin
 
@@ -47,8 +47,22 @@ Toutes les cotes sont en mm. Épaisseur 25 sauf mention contraire.
 - Aérations grillagées Ø8 : façade x=145, z=400 ; dos x=60, z=330. Presse-étoupe côté nord vers z=350 ; vérifier la longueur filetée et le lamage dans l'épaisseur 25 mm. Adapter les trous caméra/PIR/micro après réception du matériel ; vérifier champ, netteté et absence d'obstruction par la cloison épaisse.
 - Toit à 45° : longueur sur caisse 190√2 ≈ 268,7 ; débord sud 30 dans la pente et nord ≈21,3 ; débords est/ouest 30. P110 274 × 223 centré : marges 23 et 13,5. Cales de 10 mm ; ne pas visser le toit sur la porte. Couverture EPDM continue.
 - Vis inox A2 4 × 50 pour caisse et pivots (avant-trous adaptés, contrôle des longueurs et rondelles) ; fixation du bloc par vis depuis l'extérieur de longueur adaptée, sans pointe débouchante. Vis courtes adaptées pour trappe et panneau. Barre 600 × 40 × 25 ; vérifier solidité et prise au vent avant pose.
-- Le reste des règles du plan initial s'applique : aucun câble accessible aux oiseaux, bois brut intérieur, aucune intervention pendant l'occupation.
+- Le reste des règles du plan de montage s'applique : aucun câble accessible aux oiseaux, bois brut intérieur, aucune intervention pendant l'occupation.
+
+## Dessins cotés
+
+![Façade](vue-facade.svg)
+
+![Dos](vue-dos.svg)
+
+![Côtés](cotes.svg)
+
+![Débit atelier](debit.svg)
+
+![Cloison](cloison.svg)
+
+![Toit](toit.svg)
 
 ## Vérification avant construction
 
-Les longueurs demandées permettent toutes les pièces avec marge. Les cotes ci-dessus résultent d'une adaptation géométrique du plan initial, pas d'un prototype. Les SVG et tests du générateur Python historique restent en 20 mm ; ils ne constituent pas une validation de cette variante. Vérifier notamment la porte, la trappe, la couverture et l'étanchéité lors du montage à blanc.
+Les longueurs demandées permettent toutes les pièces avec marge. Les cotes ci-dessus résultent d'une adaptation géométrique du plan initial, pas d'un prototype. Les dessins et tests géométriques du générateur portent sur la version 25 mm ; ils ne constituent pas une validation matérielle. Vérifier notamment la porte, la trappe, la couverture et l'étanchéité lors du montage à blanc.
