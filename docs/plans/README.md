@@ -67,7 +67,7 @@ La porte sud ouvre la chambre ; la trappe en façade ouvre le compartiment techn
 
 ## À vérifier au montage à blanc
 
-- Hauteur totale : environ 537 mm avec le toit et le panneau. Prise au vent et fixation à adapter au support.
+- Hauteur totale : environ 533 mm avec le toit et le panneau. Prise au vent et fixation à adapter au support.
 - Le champ de la caméra à 15–20 cm du nid : l'objectif de l'OV3660 doit couvrir les 140 × 140 du fond ; mise au point à régler.
 - La porte pivote sans frotter ; le loquet ne laisse pas de jour.
 - Étanchéité de la couverture et des passages ; ventilation sans courant d'air sur le nid.
