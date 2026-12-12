@@ -1,4 +1,6 @@
-# Plans du nichoir en bois
+# Plans initiaux du nichoir en bois — 20 mm
+
+> **Historique :** le bois retenu le 12/12/2026 est de 25 mm. Pour les découpes et les cotes de construction actuelles, utiliser le [plan de fabrication 25 mm](fabrication-25mm.md). Les dessins et le générateur ci-dessous décrivent exclusivement la version initiale de 20 mm.
 
 [Accueil](../../README.md) · Générateur : [`tools/plan_nichoir.py`](../../tools/plan_nichoir.py)
 
