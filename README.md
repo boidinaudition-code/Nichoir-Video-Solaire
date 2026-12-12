@@ -2,7 +2,7 @@
 
 Nichoir en bois pour mésanges, autonome au solaire : détection des passages par capteur PIR, clip vidéo avec son, envoi en Wi-Fi vers une galerie sur Unraid.
 
-État : conception. Plans du nichoir ([docs/plans](docs/plans/README.md)) et liste d'achat ([BOM](docs/bom.md)) prêts ; rien n'est acheté, aucun firmware, aucun essai matériel.
+État : conception. Plans du nichoir ([version fabrication 25 mm](docs/plans/fabrication-25mm.md)) et liste d'achat ([BOM](docs/bom.md)) prêts ; rien n'est acheté, aucun firmware, aucun essai matériel.
 
 ## Matériel retenu
 
@@ -30,14 +30,14 @@ Références, prix et câblage : **[BOM](docs/bom.md)**. Environ 228 € TTC hor
 
 ## Le nichoir en bois
 
-Plans, débit et montage : **[docs/plans](docs/plans/README.md)**.
+Plans et débit retenus le 12/12/2026 : **[fabrication en bois 25 mm](docs/plans/fabrication-25mm.md)**. Le [plan initial 20 mm](docs/plans/README.md) et ses SVG générés restent historiques.
 
 - Chambre 140 × 140 × 230 mm, trou Ø32 (28 pour réserver aux mésanges bleues), selon le tableau LPO.
-- Planche de 20 mm, environ 2,05 m de long pour la caisse, plus le toit de 300 × 250.
+- Deux planches de 2 500 × 195 × 25 mm, bois massif brut non traité ; débit magasin (minimum 100 mm) dans le plan de fabrication. Caisse extérieure 190 × 190 mm, toit 320 × 250 en deux demi-toits.
 - Compartiment technique au-dessus de la chambre, sous le toit à 45° qui porte le panneau.
 - Côté sud pivotant pour le nettoyage d'automne ; trappe en façade, au-dessus du trou d'envol, pour l'électronique et la carte SD.
 
-![Vue de face](docs/plans/vue-facade.svg)
+![Débit magasin 25 mm](docs/plans/debit-magasin-25mm.svg)
 
 Pièces imprimées éventuelles (supports, coffret) : PETG ou ABS plutôt que PLA. Silicone autour des passages, vernis de protection sur les cartes, petit orifice bas pour évacuer l'humidité.
 
@@ -64,7 +64,8 @@ La faune passe avant les images : chambre ombragée aux heures chaudes, aucun pe
 
 ## Documentation
 
-- [Plans du nichoir](docs/plans/README.md)
+- [Plans de fabrication 25 mm et débit magasin](docs/plans/fabrication-25mm.md)
+- [Plans initiaux 20 mm (historique)](docs/plans/README.md)
 - [BOM : composants, prix, câblage](docs/bom.md)
 - [Recherches V3 : éclairage, toit, batterie, PVGIS](docs/recherches-v3.md)
 - [Inspirations BirdWatch, Naturebytes, Printables et audio](docs/inspirations-audio.md)
