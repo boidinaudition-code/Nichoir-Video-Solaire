@@ -30,12 +30,14 @@ Références, prix et câblage : **[BOM](docs/bom.md)**. Environ 228 € TTC hor
 
 ## Le nichoir en bois
 
-Plans et débit retenus le 12/12/2026 : **[fabrication en bois 25 mm](docs/plans/fabrication-25mm.md)**. Le [plan initial 20 mm](docs/plans/README.md) et ses SVG générés restent historiques.
+Plans et débit retenus le 12/12/2026 : **[fabrication en bois 25 mm](docs/plans/fabrication-25mm.md)**. Les [plans cotés et instructions de montage](docs/plans/README.md) et le générateur Python sont également en 25 mm.
 
 - Chambre 140 × 140 × 230 mm, trou Ø32 (28 pour réserver aux mésanges bleues), selon le tableau LPO.
 - Deux planches de 2 500 × 195 × 25 mm, bois massif brut non traité ; débit magasin (minimum 100 mm) dans le plan de fabrication. Caisse extérieure 190 × 190 mm, toit 320 × 250 en deux demi-toits.
 - Compartiment technique au-dessus de la chambre, sous le toit à 45° qui porte le panneau.
 - Côté sud pivotant pour le nettoyage d'automne ; trappe en façade, au-dessus du trou d'envol, pour l'électronique et la carte SD.
+
+![Façade 25 mm](docs/plans/vue-facade.svg)
 
 ![Débit magasin 25 mm](docs/plans/debit-magasin-25mm.svg)
 
@@ -65,7 +67,7 @@ La faune passe avant les images : chambre ombragée aux heures chaudes, aucun pe
 ## Documentation
 
 - [Plans de fabrication 25 mm et débit magasin](docs/plans/fabrication-25mm.md)
-- [Plans initiaux 20 mm (historique)](docs/plans/README.md)
+- [Plans cotés 25 mm et montage](docs/plans/README.md)
 - [BOM : composants, prix, câblage](docs/bom.md)
 - [Recherches V3 : éclairage, toit, batterie, PVGIS](docs/recherches-v3.md)
 - [Inspirations BirdWatch, Naturebytes, Printables et audio](docs/inspirations-audio.md)
